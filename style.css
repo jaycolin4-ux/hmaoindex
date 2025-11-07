@@ -1,0 +1,251 @@
+header{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+.logo {
+    padding-top: 28px;
+    padding-bottom: 28px;
+    padding-left: 79.5px;
+}
+body{
+    background-color: #0B1D26;
+    margin: 0;
+}
+a{
+    color: white;
+    font-family: Gilroy;
+    margin-top: 29px;
+}
+.navbar{
+    margin-top: 29px;
+    padding-bottom: 29px;    
+}
+.otsypA{
+    margin: 40px;
+}
+.profil {
+    padding-top: 28px;
+    padding-bottom: 28px;
+    width: 24px;
+    height: 24px;
+    padding-right: 79.5px;
+}
+section{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+.zagalavak{
+    padding-top: 137px;
+    padding-bottom: 677px;
+}
+h1{
+    color: #FBD784;
+    font-family:  Gilroy;
+    font-weight: ExtraBold;
+    font-size: 18px;
+    letter-spacing: 6px;
+    margin-left: 24px;
+}
+h3{
+    color: white;
+    font-family:  Angst;
+    font-weight: Bold;
+    font-size: 88px;
+    margin: auto;
+}
+p{
+    color: white;
+    font-size: 18px;
+    font-family:  Gilroy;
+    font-weight: Bold;
+}
+.page2{
+    padding-top: 279px;
+    margin-right: 290px;
+    padding-left: 290px;
+    padding-bottom: 279px;
+}
+h2{
+    color: white;
+    font-size: 64px;
+    font-family:  Angst;
+    font-weight: Bold;
+    margin: 0;
+}
+.page2text{
+    width: 632px;
+    line-height: 32px;
+}
+.p_last-child{
+    color: #FBD784;
+    font-size: 18px;
+    font-family:  Gilroy;
+    font-weight: Bold;
+}
+.foto{
+    padding-top: 180px;
+    width: 556px;
+    height: 720px;
+    padding-right: 135px;
+    padding-bottom: 180px;
+}
+.foto2{
+    padding-top: 180px;
+    width: 556px;
+    height: 720px;
+    padding-left: 180px;
+    padding-bottom: 180px;
+}
+.page3{
+    padding-top: 279px;
+    margin-right: 140px;
+    padding-left: 402px;
+    padding-bottom: 279px;
+}
+h4{
+    color: white;
+    font-size: 64px;
+    font-family:  Angst;
+    font-weight: Bold;
+    margin: 0;
+}
+/* .page3 p{
+
+} */
+.neter {
+    margin-bottom: 0;
+    width: 632px;
+    color: white;
+    font-size: 18px;
+    font-family:  Gilroy;
+    font-weight: Bold;
+    line-height: 32px;
+}
+.neter + p {
+    margin-top: 0;
+    width: 632px; 
+    color: white;
+    font-size: 18px;
+    font-family:  Gilroy;
+    font-weight: Bold;
+    line-height: 32px;
+}
+.gdelogotwotipa{
+    padding-top: 50px;
+}
+footer{
+    display: flex;
+    justify-content: center;
+}
+footer p{
+    line-height: 32px;
+}
+.otsypi{
+    margin:49px 0px;
+    width: 356px;
+}
+.onelast-child{
+    color: gray;
+    font-size: 18px;
+    font-family:  Gilroy;
+    line-height: 32px;
+    width: 413px;
+    padding-bottom: 52px;
+}
+.kanes{
+    color: #FBD784;
+    font-size: 24px;
+    margin-right: 80px;
+    padding-top: 50px;
+}
+.dada{
+    margin-left: 785px;
+}
+.seredina{
+    display: flex;
+    align-items: center;
+}
+.HG{
+    position: absolute;
+    top: -420px;
+    width: 100%;
+    z-index: -4;
+    height: 1513px;
+}
+.MG{
+    position: absolute;
+    top: 444px;
+    width: 100%;
+    z-index: -3;
+    height: 1422px;
+}
+.VG{
+    position: absolute;
+    top: 748px;
+    width: 100%;
+    z-index: -2;
+    height: 926px;
+}
+.AGY{
+    position: absolute;
+    top: -420px;
+    width: 100%;
+    z-index: -1;
+    height: 1600px;
+    background: linear-gradient(359.48deg, rgba(11, 29, 38, 0) 22.1%, rgba(11, 29, 38, 0.79) 67.98%, #0B1D26 104.03%);
+}
+.YGABYGA{
+    position: absolute;
+    top: 1180px;
+    width: 100%;
+    z-index: -1;
+    height: 700px;
+    background: linear-gradient(180deg, rgba(11, 29, 38, 0) 0%, #0B1D26 61.38%);
+}
+.strelka{
+    display: flex;
+}
+.strelka_foto{
+    width: 24px;
+    height: 16px;
+    margin-top: 22px;
+    margin-left: 15px;
+}
+
+.oneclass{
+    color: white;
+    position: absolute;
+    opacity: 10%;
+    font-family: Gilroy;
+    font-size: 240px;
+    font-weight: 700;
+    padding-right: 1540px;
+    padding-left: 140px;
+    margin-bottom: 732px;
+}
+.twoclass{
+    color: white;
+    position: absolute;
+    opacity: 10%;
+    font-family: Gilroy;
+    font-size: 240px;
+    font-weight: 700;
+    padding-right: 647px;
+    padding-left: 998px;
+    margin-bottom: 800px;
+}
+
+.logo_two {
+    padding-top: 28px;
+    padding-bottom: 28px;
+}
+
+/* .page3 p:last-child{
+    color: #FBD784;
+    font-size: 18px;
+    font-family:  Gilroy;
+    font-weight: Bold;
+} */
+
